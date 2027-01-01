@@ -1,0 +1,30 @@
+### POST public CN 987342
+create -> 201
+{"uuid":"f8e06b7e-82c4-4b32-a22e-837295256c1c","created_at":"2027-01-01T03:15:50+01:00","updated_at":"2027-01-01T03:15:50+01:00","created_by":"b766a9d4-629f-11ec-b94b-0242ac120006","product_data":{"name":"artex-probe-2602"},"product_codes":[{"id":null,"code_type":"CN","code_value":"987342","valid_from":"2027-01-01","valid_until":null,"created_at":"2027-01-01T03:15:50+01:00","updated_at":"2027-01-01T03:15:50+01:00","deleted_at":null}]}
+uuid=f8e06b7e-82c4-4b32-a22e-837295256c1c
+### PUT restricted keys public (botplus description commercial_name) + name public
+HTTP/1.1 200 OK
+Server: nginx/1.18.0
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+X-Powered-By: PHP/8.2.27
+Cache-Control: no-cache, private
+Date: Fri, 01 Jan 2027 02:15:50 GMT
+
+{"uuid":"f8e06b7e-82c4-4b32-a22e-837295256c1c","created_at":"2027-01-01T03:15:50+01:00","updated_at":"2027-01-01T03:15:50+01:00","created_by":"b766a9d4-629f-11ec-b94b-0242ac120006","product_data":{"name":"artex-probe-2602-pub","botplus":"ARTEX-BOTPLUS","description":"ARTEX-DESC","commercial_name":"ARTEX-COMNAME"},"product_codes":[{"id":1052270,"code_type":"CN","code_value":"987342","valid_from":"2027-01-01","valid_until":null,"created_at":"2027-01-01T03:15:50+01:00","updated_at":"2027-01-01T03:15:50+01:00","deleted_at":null}]}
+### GET metadata=true WITH org
+{"uuid":"f8e06b7e-82c4-4b32-a22e-837295256c1c","created_at":"2027-01-01T03:15:50+01:00","updated_at":"2027-01-01T03:15:50+01:00","created_by":"b766a9d4-629f-11ec-b94b-0242ac120006","product_data":[{"key":"name","data":"artex-probe-2602","metadata":{"product_data_uuid":"092e6825-a7a7-47a0-80ce-93bbc281f2f3","organization_uuid":"b766a9d4-629f-11ec-b94b-0242ac120006","is_public":false,"updated_at":"2027-01-01T03:15:50+01:00","previous_revision_uuid":null,"is_shared":false,"subscription_uuid":null,"subscription_priority":null}},{"key":"botplus","data":"ARTEX-BOTPLUS","metadata":{"product_data_uuid":"4765650f-5fda-4179-acdf-9f7f0f8ef2e1","organization_uuid":null,"is_public":true,"updated_at":"2027-01-01T03:15:50+01:00","previous_revision_uuid":null,"is_shared":false,"subscription_uuid":null,"subscription_priority":null}},{"key":"commercial_name","data":"ARTEX-COMNAME","metadata":{"product_data_uuid":"c5168f78-3e09-4351-8cbc-22d75988035d","organization_uuid":null,"is_public":true,"updated_at":"2027-01-01T03:15:50+01:00","previous_revision_uuid":null,"is_shared":false,"subscription_uuid":null,"subscription_priority":null}},{"key":"description","data":"ARTEX-DESC","metadata":{"product_data_uuid":"dbdf70b6-9a85-4dfe-b013-c729c6d8ec15","organization_uuid":null,"is_public":true,"updated_at":"2027-01-01T03:15:50+01:00","previous_revision_uuid":null,"is_shared":false,"subscription_uuid":null,"subscription_priority":null}},{"key":"name","data":"artex-probe-2602-pub","metadata":{"product_data_uuid":"6bb65cd3-f3fb-4c02-88d4-75cf13acbfaf","organization_uuid":null,"is_public":true,"updated_at":"2027-01-01T03:15:50+01:00","previous_revision_uuid":null,"is_shared":false,"subscription_uuid":null,"subscription_priority":null}}],"product_codes":[{"id":1052270,"code_type":"CN","code_value":"987342","valid_from":"2027-01-01","valid_until":null,"created_at":"2027-01-01T03:15:50+01:00","updated_at":"2027-01-01T03:15:50+01:00","deleted_at":null}]}
+### GET metadata=true WITHOUT org (public view only)
+{"uuid":"f8e06b7e-82c4-4b32-a22e-837295256c1c","created_at":"2027-01-01T03:15:50+01:00","updated_at":"2027-01-01T03:15:50+01:00","created_by":"b766a9d4-629f-11ec-b94b-0242ac120006","product_data":[{"key":"botplus","data":"ARTEX-BOTPLUS","metadata":{"product_data_uuid":"4765650f-5fda-4179-acdf-9f7f0f8ef2e1","organization_uuid":null,"is_public":true,"updated_at":"2027-01-01T03:15:50+01:00","previous_revision_uuid":null,"is_shared":false,"subscription_uuid":null,"subscription_priority":null}},{"key":"commercial_name","data":"ARTEX-COMNAME","metadata":{"product_data_uuid":"c5168f78-3e09-4351-8cbc-22d75988035d","organization_uuid":null,"is_public":true,"updated_at":"2027-01-01T03:15:50+01:00","previous_revision_uuid":null,"is_shared":false,"subscription_uuid":null,"subscription_priority":null}},{"key":"description","data":"ARTEX-DESC","metadata":{"product_data_uuid":"dbdf70b6-9a85-4dfe-b013-c729c6d8ec15","organization_uuid":null,"is_public":true,"updated_at":"2027-01-01T03:15:50+01:00","previous_revision_uuid":null,"is_shared":false,"subscription_uuid":null,"subscription_priority":null}},{"key":"name","data":"artex-probe-2602-pub","metadata":{"product_data_uuid":"6bb65cd3-f3fb-4c02-88d4-75cf13acbfaf","organization_uuid":null,"is_public":true,"updated_at":"2027-01-01T03:15:50+01:00","previous_revision_uuid":null,"is_shared":false,"subscription_uuid":null,"subscription_priority":null}}],"product_codes":[{"id":1052270,"code_type":"CN","code_value":"987342","valid_from":"2027-01-01","valid_until":null,"created_at":"2027-01-01T03:15:50+01:00","updated_at":"2027-01-01T03:15:50+01:00","deleted_at":null}]}
+### search by code_value 987342 (public catalog view, no org)
+{"products":[{"uuid":"f8e06b7e-82c4-4b32-a22e-837295256c1c","created_at":"2027-01-01T03:15:50+01:00","updated_at":"2027-01-01T03:15:50+01:00","created_by":"b766a9d4-629f-11ec-b94b-0242ac120006","product_data":{"botplus":"ARTEX-BOTPLUS","commercial_name":"ARTEX-COMNAME","description":"ARTEX-DESC","name":"artex-probe-2602-pub"},"product_codes":[{"id":1052270,"code_type":"CN","code_value":"987342","valid_from":"2027-01-01","valid_until":null,"created_at":"2027-01-01T03:15:50+01:00","updated_at":"2027-01-01T03:15:50+01:00","deleted_at":null}]}],"meta":{"total":1,"page":1,"limit":30,"total_pages":1}}
+### DELETE
+204
+
+### GET after DELETE
+404
+{"error":{"code":"not_found","message":"Product with UUID \u0022f8e06b7e-82c4-4b32-a22e-837295256c1c\u0022 not found"}}
+### search after DELETE
+{"products":[],"meta":{"total":0,"page":1,"limit":30,"total_pages":0}}
+### done
