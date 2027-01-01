@@ -1,0 +1,29 @@
+### docs full
+{"version":"1.0.0","description":"Pharmaceutical product identification and data management API","title":"Product Cloud API","resourceNameCollection":["ApiPlatform\\State\\ApiResource\\Error","ApiPlatform\\Validator\\Exception\\ValidationException","App\\Infrastructure\\Api\\Resource\\ProductFollowResource","App\\Infrastructure\\Api\\Resource\\ProductResource"]}
+### docs variants
+-- /api/v1/docs.jsonopenapi 200 101447
+{"openapi":"3.1.0","info":{"title":"Product Cloud API","description":"Pharmaceutical product identification and data management API","license":{"name":"Proprietary"},"version":"1.0.0"},"servers":[{"url":"\/","description":""}],"paths":{"\/api\/v1\/products":{"get":{"operationId":"api_products_get_co
+-- /api/v1/docs.jsonld 404 85
+{"error":{"code":"not_found","message":"Format \u0022jsonld\u0022 is not supported"}}
+-- /api/v1/docs.yaml 404 83
+{"error":{"code":"not_found","message":"Format \u0022yaml\u0022 is not supported"}}
+-- /api/v1/docs.json 404 83
+{"error":{"code":"not_found","message":"Format \u0022json\u0022 is not supported"}}
+### one product full
+{"uuid":"9372fecb-a109-42a9-95f3-0b1faabe04ac","created_at":"2026-12-26T04:15:32+01:00","updated_at":"2026-12-27T01:20:30+01:00","created_by":"b766a9d4-629f-11ec-b94b-0242ac120006","product_data":{"categorization":{"l1":"8","l2":"87","l3":"871","l4":"8711","code":"8711"},"description":"LA ROCHE POSAY HYALU B5 SURACTIVATED CREMA SPF 30 50 ML","equiv":"s_rec_52","has_notified_price":"0","health_group":"C03CA03","height_mm":"1","inspection_visa":"0","is_advertisable":"1","is_atc_group":"0","is_cicero":"0","is_clinical_packaging":"0","is_dietotherapeutic":"0","is_exhibitor_product":"0","is_generic":"0","is_homeopathic":"0","is_hospital_use":"0","is_long_term_treatment":"0","is_medical_device":"0","is_medicine":"0","is_narcotic":"0","is_otc":"0","is_pharmaceutical_specialty":"0","is_psychotropic":"0","is_thermolabile":"0","is_veterinary_product":"0","items_per_prescription":"0","laboratory":"L\u0027OREAL ESPA\u00d1A S.A.","laboratory_uuid":"78dad600-1971-4c63-a89c-752684611158","latitude":"0.0000000000","length_mm":"1","longitude":"0.0000000000","pvl":"31.50","pvp":"0.00","pvpeuro":"0.00","regulated_by_royal_decree":"0","social_security_covered":"0","tax":"s_iva_21","weight_g":"1","width_mm":"1"},"product_codes":[{"id":1052227,"code_type":"CN","code_value":"336966","valid_from":"2026-12-26","valid_until":null,"created_at":"2026-12-26T04:15:32+01:00","updated_at":"2026-12-26T04:15:32+01:00","deleted_at":null},{"id":1052228,"code_type":"EAN13","code_value":"3337875920667","valid_from":"2026-12-26","valid_until":null,"created_at":"2026-12-26T04:15:32+01:00","updated_at":"2026-12-26T04:15:32+01:00","deleted_at":null}]}
+### products list page2
+{"data":[{"uuid":"1399a64b-de5a-443e-924a-983e3574698e","created_at":"2026-12-24T04:15:53+01:00","updated_at":"2026-12-25T04:21:37+01:00","created_by":"b766a9d4-629f-11ec-b94b-0242ac120006"},{"uuid":"4b6db32d-2663-4e8f-b26e-98d49af34d88","created_at":"2026-12-24T04:15:53+01:00","updated_at":"2026-12-25T04:21:36+01:00","created_by":"b766a9d4-629f-11ec-b94b-0242ac120006"},{"uuid":"44c11a93-eb88-4774-a3e5-d8fe9c4cc72e","created_at":"2026-12-24T04:15:53+01:00","updated_at":"2026-12-25T04:21:36+01:00","created_by":"b766a9d4-629f-11ec-b94b-0242ac120006"},{"uuid":"c29828bd-aea4-483e-bfa8-d3d4ec92b68c","created_at":"2026-12-24T04:15:53+01:00","updated_at":"2026-12-25T04:21:36+01:00","created_by":"b766a9d4-629f-11ec-b94b-0242ac120006"},{"uuid":"272875ed-8793-44a3-9e9f-93c948bcf27c","created_at":"20
+### products headers
+HTTP/1.1 200 OK
+Server: nginx/1.18.0
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+X-Powered-By: PHP/8.2.27
+Cache-Control: no-cache, private
+Date: Fri, 01 Jan 2027 02:14:15 GMT
+
+{"data":[{"uuid":"9372fecb-a109-42a9-95f3-0b1faabe04ac","created_at":"2026-12-26T04:15:32+01:00","updated_at":"2026-12-27T01:20:30+01:00","created_by":"b766a9d4-629f-11ec-b94b-0242ac120006"},{"uuid":"f304b504-9202-4c99-a6f5-abf5bdfab4fd","created_at":"2026-12-26T04:15:31+01:00","updated_at":"2026-12-27T01:20:30+01:00","created_by":"b766a9d4-629f-11ec-b94b-0242ac120006"},{"uui
+### 404 route listing try unknown /api/v1/xyz
+{"error":{"code":"not_found","message":"No route found for \u0022GET http:\/\/10.64.5.3\/api\/v1\/xyzabc\u0022"}}
+### done
