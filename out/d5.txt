@@ -1,0 +1,119 @@
+### id
+uid=0(root) gid=0(root) groups=0(root)
+fb79494be6d7
+Fri Jan  1 02:13:46 UTC 2027
+### p1 10.64.5.3 products
+HTTP/1.1 200 OK
+Server: nginx/1.18.0
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+X-Powered-By: PHP/8.2.27
+Cache-Control: no-cache, private
+Date: Fri, 01 Jan 2027 02:13:47 GMT
+
+{"data":[{"uuid":"9372fecb-a109-42a9-95f3-0b1faabe04ac","created_at":"2026-12-26T04:15:32+01:00","updated_at":"2026-12-27T01:20:30+01:00","created_by":"b766a9d4-629f-11ec-b94b-0242ac120006"},{"uuid":"f5a66ee4-41bc-43dc-9afb-c035ec187829","created_at":"2026-12-26T04:15:31+01:00","updated_at":"2026-12-27T01:20:30+01:00","created_by":"b766a9d4-629f-11ec-b94b-0242ac120006"},{"uuid":"f304b504-9202-4c99-a6f5-abf5bdfab4fd","created_at":"2026-12-26T04:15:31+01:00","updated_at":"2026-12-27T01:20:30+01:00","created_by":"b766a9d4-629f-11ec-b94b-0242ac120006"},{"uuid":"25a1f436-37c2-4857-8a74-ea3dbaff8b3d","created_at":"2026-12-25T04:15:39+01:00","updated_at":"2026-12-26T01:20:46+01:00","created_by":"b766a9d4-629f-11ec-b94b-0242ac120006"},{"uuid":"d4ead74a-1734-4f8a-9c8f-4b2217bbf55a","created_at":"2026-12-25T04:15:39+01:00","updated_at":"2026-12-26T01:20:49+01:00","created_by":"b766a9d4-629f-11ec-b94b-0242ac120006"},{"uuid":"3f6a0dee-5b47-4b8f-87d2-bba0dacf9530","created_at"
+### p2 10.64.4.2 products
+HTTP/1.1 200 OK
+Server: nginx/1.18.0
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+X-Powered-By: PHP/8.2.27
+Cache-Control: no-cache, private
+Date: Fri, 01 Jan 2027 02:13:48 GMT
+
+{"data":[{"uuid":"9372fecb-a109-42a9-95f3-0b1faabe04ac","created_at":"2026-12-26T04:15:32+01:00","updated_at":"2026-12-27T01:20:30+01:00","created_by":"b766a9d4-629f-11ec-b94b-0242ac120006"},{"uuid":"f304b504-9202-4c99-a6f5-abf5bdfab4fd","created_at":"2026-12-26T04:15:31+01:00","updated_at":"2026-12-27T01:20:30+01:00","created_by":"b766a9d4-629f-11ec-b94b-0242ac120006"},{"uui
+### root 10.64.5.3
+HTTP/1.1 404 Not Found
+Server: nginx/1.18.0
+Content-Type: text/html; charset=UTF-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+X-Powered-By: PHP/8.2.27
+Vary: Accept
+Cache-Control: no-cache, private
+Date: Fri, 01 Jan 2027 02:13:48 GMT
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="robots" content="noindex,nofollow,noarchive" />
+    <title>An Error Occurred: Not Found</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 128 128%22><text y=%221.2em%22 font-size=%2296%22>❌</text></svg>" />
+    <style>body { background-color: #fff; color: #222; font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; margin: 0; }
+.container { marg
+### OPTIONS /api/v1/products
+HTTP/1.1 405 Method Not Allowed
+Server: nginx/1.18.0
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+X-Powered-By: PHP/8.2.27
+Cache-Control: no-cache, private
+Date: Fri, 01 Jan 2027 02:13:48 GMT
+
+{"error":{"code":"method_not_allowed","message":"No route found for \u0022OPTIONS http:\/\/10.64.5.3\/api\/v1\/products\u0022: Method Not Allowed (Allow: GET, POST)"}}
+### OPTIONS /api/v1/products/x
+HTTP/1.1 405 Method Not Allowed
+Server: nginx/1.18.0
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+X-Powered-By: PHP/8.2.27
+Cache-Control: no-cache, private
+Date: Fri, 01 Jan 2027 02:13:48 GMT
+
+{"error":{"code":"method_not_allowed","message":"No route found for \u0022OPTIONS http:\/\/10.64.5.3\/api\/v1\/products\/x\u0022: Method Not Allowed (Allow: PUT, DELETE)"}}
+== /api -> 404 993 :: <!DOCTYPE html> <html lang="en"> <head>     <meta charset="UTF-8" />     <meta name="robots" content="noindex,nofollow,noarchive" />     <title>An Error Occurred: Not Found</title>
+== /api/v1 -> 500 65 :: {"error":{"code":"internal_error","message":"An error occurred"}}
+== /api/v1/medicines -> 404 116 :: {"error":{"code":"not_found","message":"No route found for \u0022GET http:\/\/10.64.5.3\/api\/v1\/medicines\u0022"}}
+== /api/v1/categories -> 404 117 :: {"error":{"code":"not_found","message":"No route found for \u0022GET http:\/\/10.64.5.3\/api\/v1\/categories\u0022"}}
+== /api/v1/brands -> 404 113 :: {"error":{"code":"not_found","message":"No route found for \u0022GET http:\/\/10.64.5.3\/api\/v1\/brands\u0022"}}
+== /api/v1/labs -> 404 111 :: {"error":{"code":"not_found","message":"No route found for \u0022GET http:\/\/10.64.5.3\/api\/v1\/labs\u0022"}}
+== /api/v1/laboratories -> 404 119 :: {"error":{"code":"not_found","message":"No route found for \u0022GET http:\/\/10.64.5.3\/api\/v1\/laboratories\u0022"}}
+== /api/v1/docs -> 200 364 :: {"version":"1.0.0","description":"Pharmaceutical product identification and data management API","title":"Product Cloud API","resourceNameCollection":["ApiPlatform\State\ApiResou
+== /api/v1/doc -> 404 110 :: {"error":{"code":"not_found","message":"No route found for \u0022GET http:\/\/10.64.5.3\/api\/v1\/doc\u0022"}}
+== /api/v1/swagger.json -> 404 119 :: {"error":{"code":"not_found","message":"No route found for \u0022GET http:\/\/10.64.5.3\/api\/v1\/swagger.json\u0022"}}
+== /api/doc -> 404 106 :: {"error":{"code":"not_found","message":"No route found for \u0022GET http:\/\/10.64.5.3\/api\/doc\u0022"}}
+== /api/docs -> 404 107 :: {"error":{"code":"not_found","message":"No route found for \u0022GET http:\/\/10.64.5.3\/api\/docs\u0022"}}
+== /docs -> 404 993 :: <!DOCTYPE html> <html lang="en"> <head>     <meta charset="UTF-8" />     <meta name="robots" content="noindex,nofollow,noarchive" />     <title>An Error Occurred: Not Found</title>
+== /swagger -> 404 993 :: <!DOCTYPE html> <html lang="en"> <head>     <meta charset="UTF-8" />     <meta name="robots" content="noindex,nofollow,noarchive" />     <title>An Error Occurred: Not Found</title>
+== /swagger.json -> 404 993 :: <!DOCTYPE html> <html lang="en"> <head>     <meta charset="UTF-8" />     <meta name="robots" content="noindex,nofollow,noarchive" />     <title>An Error Occurred: Not Found</title>
+== /openapi.json -> 404 993 :: <!DOCTYPE html> <html lang="en"> <head>     <meta charset="UTF-8" />     <meta name="robots" content="noindex,nofollow,noarchive" />     <title>An Error Occurred: Not Found</title>
+== /api/v1/openapi.json -> 404 119 :: {"error":{"code":"not_found","message":"No route found for \u0022GET http:\/\/10.64.5.3\/api\/v1\/openapi.json\u0022"}}
+== /health -> 404 993 :: <!DOCTYPE html> <html lang="en"> <head>     <meta charset="UTF-8" />     <meta name="robots" content="noindex,nofollow,noarchive" />     <title>An Error Occurred: Not Found</title>
+== /api/v1/health -> 404 113 :: {"error":{"code":"not_found","message":"No route found for \u0022GET http:\/\/10.64.5.3\/api\/v1\/health\u0022"}}
+== /api/v1/users -> 404 112 :: {"error":{"code":"not_found","message":"No route found for \u0022GET http:\/\/10.64.5.3\/api\/v1\/users\u0022"}}
+== /api/v1/organizations -> 404 120 :: {"error":{"code":"not_found","message":"No route found for \u0022GET http:\/\/10.64.5.3\/api\/v1\/organizations\u0022"}}
+== /api/v1/me -> 404 109 :: {"error":{"code":"not_found","message":"No route found for \u0022GET http:\/\/10.64.5.3\/api\/v1\/me\u0022"}}
+== /api/v1/whoami -> 404 113 :: {"error":{"code":"not_found","message":"No route found for \u0022GET http:\/\/10.64.5.3\/api\/v1\/whoami\u0022"}}
+== /api/v1/login -> 404 112 :: {"error":{"code":"not_found","message":"No route found for \u0022GET http:\/\/10.64.5.3\/api\/v1\/login\u0022"}}
+== /api/v1/products/count -> 405 172 :: {"error":{"code":"method_not_allowed","message":"No route found for \u0022GET http:\/\/10.64.5.3\/api\/v1\/products\/count\u0022: Method Not Allowed (Allow: PUT, DELETE)"}}
+== /api/v1/statistics -> 404 117 :: {"error":{"code":"not_found","message":"No route found for \u0022GET http:\/\/10.64.5.3\/api\/v1\/statistics\u0022"}}
+== /api/v1/stats -> 404 112 :: {"error":{"code":"not_found","message":"No route found for \u0022GET http:\/\/10.64.5.3\/api\/v1\/stats\u0022"}}
+== /api/v1/version -> 404 114 :: {"error":{"code":"not_found","message":"No route found for \u0022GET http:\/\/10.64.5.3\/api\/v1\/version\u0022"}}
+== /api/v1/status -> 404 113 :: {"error":{"code":"not_found","message":"No route found for \u0022GET http:\/\/10.64.5.3\/api\/v1\/status\u0022"}}
+== /api/v1/product-data -> 404 119 :: {"error":{"code":"not_found","message":"No route found for \u0022GET http:\/\/10.64.5.3\/api\/v1\/product-data\u0022"}}
+== /api/v1/import -> 404 113 :: {"error":{"code":"not_found","message":"No route found for \u0022GET http:\/\/10.64.5.3\/api\/v1\/import\u0022"}}
+== /api/v1/export -> 404 113 :: {"error":{"code":"not_found","message":"No route found for \u0022GET http:\/\/10.64.5.3\/api\/v1\/export\u0022"}}
+== /api/v1/signals -> 404 114 :: {"error":{"code":"not_found","message":"No route found for \u0022GET http:\/\/10.64.5.3\/api\/v1\/signals\u0022"}}
+== /api/v1/prices -> 404 113 :: {"error":{"code":"not_found","message":"No route found for \u0022GET http:\/\/10.64.5.3\/api\/v1\/prices\u0022"}}
+== /api/v1/offers -> 404 113 :: {"error":{"code":"not_found","message":"No route found for \u0022GET http:\/\/10.64.5.3\/api\/v1\/offers\u0022"}}
+== /api/v1/stock -> 404 112 :: {"error":{"code":"not_found","message":"No route found for \u0022GET http:\/\/10.64.5.3\/api\/v1\/stock\u0022"}}
+== /api/v1/debug -> 404 112 :: {"error":{"code":"not_found","message":"No route found for \u0022GET http:\/\/10.64.5.3\/api\/v1\/debug\u0022"}}
+== /_profiler -> 404 993 :: <!DOCTYPE html> <html lang="en"> <head>     <meta charset="UTF-8" />     <meta name="robots" content="noindex,nofollow,noarchive" />     <title>An Error Occurred: Not Found</title>
+== /phpinfo -> 404 993 :: <!DOCTYPE html> <html lang="en"> <head>     <meta charset="UTF-8" />     <meta name="robots" content="noindex,nofollow,noarchive" />     <title>An Error Occurred: Not Found</title>
+### uuid GET 405 body
+HTTP/1.1 200 OK
+Server: nginx/1.18.0
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+X-Powered-By: PHP/8.2.27
+Cache-Control: no-cache, private
+Date: Fri, 01 Jan 2027 02:13:49 GMT
+
+{"uuid":"9372fecb-a109-42a9-95f3-0b1faabe04ac","created_at":"2026-12-26T04:15:32+01:00","updated_at":"2026-12-27T01:20:30+01:00","created_by":"b766a9d4-629f-11ec-b94b-0242ac120006","product_data":{"categorization":{"l1":"8","l2":"87","l3":"871","l4":"8711","code":"8711"},"description":"LA ROCHE POSAY HYALU B5 SURACTIVATED CREMA SPF 30 50 ML","equiv":"s_rec_52","has_notified_p
+### done
