@@ -1,0 +1,58 @@
+### id
+root
+fb79494be6d7
+### POST private_codes
+create_private -> 400
+{"error":{"code":"validation_error","message":"Unknown private code type for this organization"}}
+### POST public CN 987341
+create_public -> 201
+{"uuid":"ceea5ea1-277f-43cc-8a98-8d3f8dd960e9","created_at":"2027-01-01T03:15:22+01:00","updated_at":"2027-01-01T03:15:22+01:00","created_by":"b766a9d4-629f-11ec-b94b-0242ac120006","product_data":{"name":"artex-probe-2601"},"product_codes":[{"id":null,"code_type":"CN","code_value":"987341","valid_from":"2027-01-01","valid_until":null,"created_at":"2027-01-01T03:15:22+01:00","updated_at":"2027-01-01T03:15:22+01:00","deleted_at":null}]}
+uuid=ceea5ea1-277f-43cc-8a98-8d3f8dd960e9
+### GET created
+HTTP/1.1 200 OK
+Server: nginx/1.18.0
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+X-Powered-By: PHP/8.2.27
+Cache-Control: no-cache, private
+Date: Fri, 01 Jan 2027 02:15:22 GMT
+
+{"uuid":"ceea5ea1-277f-43cc-8a98-8d3f8dd960e9","created_at":"2027-01-01T03:15:22+01:00","updated_at":"2027-01-01T03:15:22+01:00","created_by":"b766a9d4-629f-11ec-b94b-0242ac120006","product_data":{"name":"artex-probe-2601"},"product_codes":[{"id":1052269,"code_type":"CN","code_value":"987341","valid_from":"2027-01-01","valid_until":null,"created_at":"2027-01-01T03:15:22+01:00","updated_at":"2027-01-01T03:15:22+01:00","deleted_at":null}]}
+### PUT update name + try restricted key botplus public
+HTTP/1.1 200 OK
+Server: nginx/1.18.0
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+X-Powered-By: PHP/8.2.27
+Cache-Control: no-cache, private
+Date: Fri, 01 Jan 2027 02:15:23 GMT
+
+{"uuid":"ceea5ea1-277f-43cc-8a98-8d3f8dd960e9","created_at":"2027-01-01T03:15:22+01:00","updated_at":"2027-01-01T03:15:22+01:00","created_by":"b766a9d4-629f-11ec-b94b-0242ac120006","product_data":{"name":"artex-probe-2601-updated","botplus":"artex-probe"},"product_codes":[{"id":1052269,"code_type":"CN","code_value":"987341","valid_from":"2027-01-01","valid_until":null,"created_at":"2027-01-01T03:15:22+01:00","updated_at":"2027-01-01T03:15:22+01:00","deleted_at":null}]}
+### GET after PUT
+{"uuid":"ceea5ea1-277f-43cc-8a98-8d3f8dd960e9","created_at":"2027-01-01T03:15:22+01:00","updated_at":"2027-01-01T03:15:22+01:00","created_by":"b766a9d4-629f-11ec-b94b-0242ac120006","product_data":{"name":"artex-probe-2601-updated","botplus":"artex-probe"},"product_codes":[{"id":1052269,"code_type":"CN","code_value":"987341","valid_from":"2027-01-01","valid_until":null,"created_at":"2027-01-01T03:15:22+01:00","updated_at":"2027-01-01T03:15:22+01:00","deleted_at":null}]}
+### DELETE
+HTTP/1.1 204 No Content
+Server: nginx/1.18.0
+Connection: keep-alive
+X-Powered-By: PHP/8.2.27
+Cache-Control: no-cache, private
+Date: Fri, 01 Jan 2027 02:15:23 GMT
+
+
+### GET after DELETE (expect 404)
+HTTP/1.1 404 Not Found
+Server: nginx/1.18.0
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+X-Powered-By: PHP/8.2.27
+Cache-Control: no-cache, private
+Date: Fri, 01 Jan 2027 02:15:23 GMT
+
+{"error":{"code":"not_found","message":"Product with UUID \u0022ceea5ea1-277f-43cc-8a98-8d3f8dd960e9\u0022 not found"}}
+### re-DELETE idempotency (expect 404)
+404
+{"error":{"code":"not_found","message":"Product with UUID \u0022ceea5ea1-277f-43cc-8a98-8d3f8dd960e9\u0022 not found"}}
+### done
