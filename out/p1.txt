@@ -1,0 +1,11 @@
+### id
+root
+fb79494be6d7
+Fri Jan  1 02:16:50 UTC 2027
+### productcloud list
+http=200
+{"data":[{"uuid":"9372fecb-a109-42a9-95f3-0b1faabe04ac","created_at":"2026-12-26T04:15:32+01:00","updated_at":"2026-12-27T01:20:30+01:00","created_by":"b766a9d4-629f-11ec-b94b-0242ac120006"},{"uuid":"f304b504-9202-4c99-a6f5-abf5bdfab4fd","created_at":"2026-12-26T04:15:31+01:00","updated_at":"2026-12
+### openapi
+http=200 size=101447
+### paths
+### done
