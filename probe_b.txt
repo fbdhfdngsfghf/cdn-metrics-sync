@@ -1,0 +1,26 @@
+### id
+uid=0(root) gid=0(root) groups=0(root)
+
+### hostname
+fb79494be6d7
+
+### cat /etc/os-release | head -3
+PRETTY_NAME="Debian GNU/Linux 13 (trixie)"
+NAME="Debian GNU/Linux"
+VERSION_ID="13"
+
+### cat /proc/1/cmdline | tr '\0' ' '
+puma 7.2.1 (tcp://[::]:3000) [app]    
+### cat /etc/hosts
+127.0.0.1	localhost
+::1	localhost ip6-localhost ip6-loopback
+fe00::0	ip6-localnet
+ff00::0	ip6-mcastprefix
+ff02::1	ip6-allnodes
+ff02::2	ip6-allrouters
+172.18.0.6	fb79494be6d7
+
+### cat /etc/resolv.conf
+search c.farmacloud.internal. google.internal.
+nameserver 127.0.0.11
+options ndots:0
