@@ -1,0 +1,61 @@
+--- baseline
+{"products":[],"meta":{"total":0,"page":1,"limit":30,"total_pages":0}}
+[HTTP=200 t=0.027568]
+--- value-quote
+{"products":[],"meta":{"total":0,"page":1,"limit":30,"total_pages":0}}
+[HTTP=200 t=8.920382]
+--- value-quote2
+{"products":[],"meta":{"total":0,"page":1,"limit":30,"total_pages":0}}
+[HTTP=200 t=2.261553]
+--- unknown-key
+{"products":[],"meta":{"total":0,"page":1,"limit":30,"total_pages":0}}
+[HTTP=200 t=0.016549]
+--- keyname-sqli-sleep
+{"error":{"code":"validation_error","message":"product_data.name%\u0027 AND SLEEP(3)-- : invalid field name ([A-Za-z0-9_.-], 1-100 chars)","details":{"violations":[{"field":"product_data.name%\u0027 AND SLEEP(3)-- ","message":"product_data.name%\u0027 AND SLEEP(3)-- : invalid field name ([A-Za-z0-9_.-], 1-100 chars)"}]}}}
+[HTTP=400 t=0.005107]
+--- value-sqli-sleep-mysql
+{"products":[],"meta":{"total":0,"page":1,"limit":30,"total_pages":0}}
+[HTTP=200 t=1.624271]
+--- value-sqli-sleep-pg
+{"products":[],"meta":{"total":0,"page":1,"limit":30,"total_pages":0}}
+[HTTP=200 t=0.404226]
+--- codevalue-sqli-sleep
+{"products":[],"meta":{"total":0,"page":1,"limit":30,"total_pages":0}}
+[HTTP=200 t=1.628729]
+--- nested-field
+{"products":[],"meta":{"total":0,"page":1,"limit":30,"total_pages":0}}
+[HTTP=200 t=0.014476]
+--- nested-key-sqli
+{"error":{"code":"validation_error","message":"product_data.botplus.generi\u0027 AND SLEEP(3)-- : invalid field name ([A-Za-z0-9_.-], 1-100 chars)","details":{"violations":[{"field":"product_data.botplus.generi\u0027 AND SLEEP(3)-- ","message":"product_data.botplus.generi\u0027 AND SLEEP(3)-- : invalid field name ([A-Za-z0-9_.-], 1-100 chars)"}]}}}
+[HTTP=400 t=0.004768]
+=== path enum
+/api/v1/organizations HTTP=404 len=120 {"error":{"code":"not_found","message":"No route found for \u0022GET http:\/\/10.64.5.3\/api\/v1\/organizations\u0022"}}
+/api/v1/organizations/ HTTP=404 len=122 {"error":{"code":"not_found","message":"No route found for \u0022GET http:\/\/10.64.5.3\/api\/v1\/organizations\/\u0022"
+/api/v1/users HTTP=404 len=112 {"error":{"code":"not_found","message":"No route found for \u0022GET http:\/\/10.64.5.3\/api\/v1\/users\u0022"}}
+/api/v1/user HTTP=404 len=111 {"error":{"code":"not_found","message":"No route found for \u0022GET http:\/\/10.64.5.3\/api\/v1\/user\u0022"}}
+/api/v1/health HTTP=404 len=113 {"error":{"code":"not_found","message":"No route found for \u0022GET http:\/\/10.64.5.3\/api\/v1\/health\u0022"}}
+/health HTTP=404 len=993 <!DOCTYPE html> <html lang="en"> <head>     <meta charset="UTF-8" />     <meta name="robots" content="noindex,nofollow,n
+/api/v1/status HTTP=404 len=113 {"error":{"code":"not_found","message":"No route found for \u0022GET http:\/\/10.64.5.3\/api\/v1\/status\u0022"}}
+/api/v1/version HTTP=404 len=114 {"error":{"code":"not_found","message":"No route found for \u0022GET http:\/\/10.64.5.3\/api\/v1\/version\u0022"}}
+/api/v1/admin HTTP=404 len=112 {"error":{"code":"not_found","message":"No route found for \u0022GET http:\/\/10.64.5.3\/api\/v1\/admin\u0022"}}
+/api/v1/debug HTTP=404 len=112 {"error":{"code":"not_found","message":"No route found for \u0022GET http:\/\/10.64.5.3\/api\/v1\/debug\u0022"}}
+/api/v1/docs HTTP=200 len=364 {"version":"1.0.0","description":"Pharmaceutical product identification and data management API","title":"Product Cloud 
+/api/v1/products/codes HTTP=405 len=172 {"error":{"code":"method_not_allowed","message":"No route found for \u0022GET http:\/\/10.64.5.3\/api\/v1\/products\/cod
+/api/v1/codes HTTP=404 len=112 {"error":{"code":"not_found","message":"No route found for \u0022GET http:\/\/10.64.5.3\/api\/v1\/codes\u0022"}}
+/api/v1/brands HTTP=404 len=113 {"error":{"code":"not_found","message":"No route found for \u0022GET http:\/\/10.64.5.3\/api\/v1\/brands\u0022"}}
+/api/v1/laboratories HTTP=404 len=119 {"error":{"code":"not_found","message":"No route found for \u0022GET http:\/\/10.64.5.3\/api\/v1\/laboratories\u0022"}}
+/api/v1/categories HTTP=404 len=117 {"error":{"code":"not_found","message":"No route found for \u0022GET http:\/\/10.64.5.3\/api\/v1\/categories\u0022"}}
+/api/v1/stats HTTP=404 len=112 {"error":{"code":"not_found","message":"No route found for \u0022GET http:\/\/10.64.5.3\/api\/v1\/stats\u0022"}}
+/api/v1/events HTTP=404 len=113 {"error":{"code":"not_found","message":"No route found for \u0022GET http:\/\/10.64.5.3\/api\/v1\/events\u0022"}}
+/api/v1/jobs HTTP=404 len=111 {"error":{"code":"not_found","message":"No route found for \u0022GET http:\/\/10.64.5.3\/api\/v1\/jobs\u0022"}}
+/api/v1/export HTTP=404 len=113 {"error":{"code":"not_found","message":"No route found for \u0022GET http:\/\/10.64.5.3\/api\/v1\/export\u0022"}}
+/api/v1/import HTTP=404 len=113 {"error":{"code":"not_found","message":"No route found for \u0022GET http:\/\/10.64.5.3\/api\/v1\/import\u0022"}}
+/api/v1/webhooks HTTP=404 len=115 {"error":{"code":"not_found","message":"No route found for \u0022GET http:\/\/10.64.5.3\/api\/v1\/webhooks\u0022"}}
+/api/v1/config HTTP=404 len=113 {"error":{"code":"not_found","message":"No route found for \u0022GET http:\/\/10.64.5.3\/api\/v1\/config\u0022"}}
+/api/v1/settings HTTP=404 len=115 {"error":{"code":"not_found","message":"No route found for \u0022GET http:\/\/10.64.5.3\/api\/v1\/settings\u0022"}}
+/api/v1/organizations/uuid HTTP=404 len=126 {"error":{"code":"not_found","message":"No route found for \u0022GET http:\/\/10.64.5.3\/api\/v1\/organizations\/uuid\u0
+/api/v1/products/import HTTP=405 len=173 {"error":{"code":"method_not_allowed","message":"No route found for \u0022GET http:\/\/10.64.5.3\/api\/v1\/products\/imp
+/api/v1/products/export HTTP=405 len=173 {"error":{"code":"method_not_allowed","message":"No route found for \u0022GET http:\/\/10.64.5.3\/api\/v1\/products\/exp
+/api/v1/products/batch HTTP=405 len=172 {"error":{"code":"method_not_allowed","message":"No route found for \u0022GET http:\/\/10.64.5.3\/api\/v1\/products\/bat
+/api/v1/products/count HTTP=405 len=172 {"error":{"code":"method_not_allowed","message":"No route found for \u0022GET http:\/\/10.64.5.3\/api\/v1\/products\/cou
+### done
